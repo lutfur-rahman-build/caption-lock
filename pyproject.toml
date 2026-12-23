@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "captionlock"
+version = "0.1.0"
+description = "AI video garbles your language. CaptionLock doesn't. Pixel-perfect native-script captions for Shorts/Reels — local, no API key."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["captions", "subtitles", "srt", "youtube-shorts", "bengali", "hindi", "urdu", "arabic", "ffmpeg", "libass"]
+classifiers = ["License :: OSI Approved :: MIT License", "Topic :: Multimedia :: Video"]
+
+[project.scripts]
+captionlock = "captionlock:main"
+
+[tool.setuptools]
+py-modules = ["captionlock"]
