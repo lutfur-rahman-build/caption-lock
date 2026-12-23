@@ -8,8 +8,8 @@ SRT in → pixel-perfect burned captions out, in your native script.
 Local, free, no API key, no watermark, no upload.
 
 ```bash
-git clone https://github.com/lutfur-rahman-build/captionlock.git
-cd captionlock
+git clone https://github.com/lutfur-rahman-build/caption-lock.git
+cd caption-lock
 python3 captionlock.py demo        # 6s Bengali + Hindi + English demo MP4
 ```
 
